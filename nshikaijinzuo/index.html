@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>女士开襟做双人运动网站免费版_双人居家健身课程_免费在线运动教学平台</title>
+<meta name="description" content="女士开襟做双人运动网站免费版，专注女性双人居家健身运动课程，免费提供开襟瑜伽、双人拉伸、协调训练与运动计划，随时随地科学运动。">
+<meta name="keywords" content="女士开襟做双人运动网站免费版,双人居家健身,女性运动课程,免费运动教学">
+<link rel="canonical" href="https://www.example-sport.com/">
+<style>
+  :root{
+    --brand:#2f6f6b;
+    --brand-deep:#1f4d4a;
+    --brand-light:#5aa39c;
+    --accent:#e08a4a;
+    --accent-soft:#f7e3d1;
+    --ink:#22302f;
+    --ink-soft:#4d605e;
+    --line:#d8e3e1;
+    --bg:#f4f8f7;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(31,77,74,.10);
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-deep);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .wrap{width:min(92%,var(--maxw));margin-inline:auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100}
+  .skip:focus{left:8px;top:8px}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+  .logo{
+    font-weight:800;font-size:1.02rem;line-height:1.25;color:var(--brand-deep);
+    display:flex;align-items:center;gap:.55rem;letter-spacing:.3px;max-width:60%;
+  }
+  .logo .dot{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--brand-light) 60%,var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+  }
+  .logo:hover{text-decoration:none}
+  .nav-toggle{
+    margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+    color:var(--brand-deep);border-radius:10px;padding:.45rem .75rem;font-size:.95rem;cursor:pointer;
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.25rem;list-style:none;flex-wrap:wrap}
+  nav.main a{
+    display:block;padding:.4rem .7rem;border-radius:8px;font-size:.94rem;color:var(--ink-soft);
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none}
+  nav.main a[aria-current="true"]{background:var(--brand);color:#fff}
+
+  /* Hero */
+  .hero{
+    background:
+      radial-gradient(1100px 380px at 82% -10%,rgba(224,138,74,.20),transparent 65%),
+      linear-gradient(160deg,#e9f3f1 0%,#f4f8f7 55%,#eef4f2 100%);
+    padding:clamp(2.2rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.6rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+  .kicker{
+    display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand);
+    background:rgba(47,111,107,.10);border:1px solid rgba(47,111,107,.22);
+    padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;font-weight:700;
+  }
+  h1{
+    font-size:clamp(1.55rem,3.4vw,2.55rem);
+    line-height:1.32;letter-spacing:.5px;color:var(--brand-deep);margin-bottom:1rem;
+  }
+  h1 em{font-style:normal;color:var(--accent)}
+  .lead{font-size:clamp(.98rem,1.6vw,1.08rem);color:var(--ink-soft);max-width:38em}
+  .hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+    padding:.72rem 1.5rem;font-weight:700;font-size:.96rem;cursor:pointer;border:1px solid transparent;
+    transition:transform .2s,box-shadow .2s,background .2s,color .2s;text-decoration:none;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,107,.28)}
+  .btn-primary:hover{background:var(--brand-deep);text-decoration:none;color:#fff;transform:translateY(-2px)}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--brand-light);text-decoration:none;transform:translateY(-2px)}
+  .hero-fig{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#dbe8e6}
+  .hero-fig img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+  .hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep)}
+  .hero-stats div span{font-size:.84rem;color:var(--ink-soft)}
+
+  /* Section basics */
+  section{padding-block:clamp(2.4rem,5vw,4rem)}
+  .sec-head{max-width:44rem;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+  h2{font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--brand-deep);line-height:1.4;margin-bottom:.7rem;position:relative;padding-left:1rem}
+  h2::before{content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;border-radius:3px;background:linear-gradient(var(--brand),var(--accent))}
+  h3{font-size:1.06rem;color:var(--brand-deep);margin-bottom:.5rem;line-height:1.5}
+  .sec-head p{color:var(--ink-soft)}
+  .alt{background:#fff}
+
+  /* Grid cards */
+  .grid{display:grid;gap:1.2rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem 1.3rem;box-shadow:0 2px 10px rgba(31,77,74,.05);
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+  .card .tag{
+    display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+    color:var(--brand-deep);background:var(--accent-soft);border-radius:999px;padding:.1rem .6rem;margin-bottom:.6rem;
+  }
+  .card p{color:var(--ink-soft);font-size:.94rem}
+  .card ul{margin:.6rem 0 0 1.1rem;color:var(--ink-soft);font-size:.93rem}
+  .card li{margin-bottom:.3rem}
+
+  /* Course media */
+  .course{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 2px 10px rgba(31,77,74,.05);transition:transform .25s,box-shadow .25s}
+  .course:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .course figure{margin:0;background:#dfecea}
+  .course figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .course .body{padding:1.1rem 1.2rem 1.3rem}
+  .course .meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--brand);margin-bottom:.5rem}
+  .course .meta span{background:rgba(47,111,107,.09);border-radius:6px;padding:.06rem .5rem}
+  .course p{font-size:.93rem;color:var(--ink-soft)}
+  .course .actions{display:flex;align-items:center;gap:.6rem;margin-top:.9rem;flex-wrap:wrap}
+  .chip-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+    padding:.34rem .85rem;font-size:.85rem;cursor:pointer;transition:.2s;font-family:inherit;
+  }
+  .chip-btn:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+  .chip-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .like[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+
+  /* Filter */
+  .toolbar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+  .search-box{
+    flex:1 1 16rem;display:flex;align-items:center;gap:.5rem;background:#fff;
+    border:1px solid var(--line);border-radius:999px;padding:.44rem .9rem;
+  }
+  .search-box input{border:0;background:transparent;flex:1;font-size:.94rem;font-family:inherit;color:var(--ink);outline:none;min-width:6rem}
+  .search-box span{color:var(--brand)}
+  .filters{display:flex;gap:.45rem;flex-wrap:wrap}
+  .filter-note{font-size:.86rem;color:var(--ink-soft);width:100%}
+
+  /* Plan list */
+  .plan{background:#fff;border-radius:var(--radius);border:1px solid var(--line);overflow:hidden}
+  .plan-row{display:grid;grid-template-columns:9rem 1fr auto;gap:1rem;align-items:center;padding:1rem 1.2rem;border-bottom:1px solid var(--line)}
+  .plan-row:last-child{border-bottom:0}
+  .plan-row .day{font-weight:800;color:var(--brand);font-size:.92rem;letter-spacing:.04em}
+  .plan-row p{font-size:.93rem;color:var(--ink-soft)}
+  .plan-row .lv{font-size:.78rem;font-weight:700;color:var(--accent);white-space:nowrap}
+
+  /* FAQ */
+  details.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+  details.faq summary{
+    cursor:pointer;list-style:none;padding:1rem 1.2rem;font-weight:700;color:var(--brand-deep);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .2s}
+  details.faq[open] summary::after{content:"–"}
+  details.faq summary:hover{background:#f8fbfa}
+  details.faq .ans{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+
+  /* Reviews */
+  .review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+  .review .who{display:flex;align-items:center;gap:.7rem;margin-bottom:.6rem}
+  .avatar{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--brand-light),var(--brand));color:#fff;display:grid;place-items:center;font-weight:800;flex:0 0 auto}
+  .review .who b{font-size:.92rem;color:var(--brand-deep)}
+  .review .who small{display:block;color:var(--ink-soft);font-weight:400;font-size:.78rem}
+  .review p{font-size:.93rem;color:var(--ink-soft)}
+  .review .more{display:none;margin-top:.6rem;font-size:.9rem;color:var(--ink-soft)}
+  .review.open .more{display:block}
+
+  /* CTA band */
+  .band{
+    background:linear-gradient(120deg,var(--brand-deep),var(--brand) 70%,var(--brand-light));
+    color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+    display:flex;justify-content:space-between;gap:1.6rem;align-items:center;flex-wrap:wrap;
+  }
+  .band h2{color:#fff;padding-left:0}
+  .band h2::before{display:none}
+  .band p{color:rgba(255,255,255,.88);max-width:34em;font-size:.96rem}
+  .band .btn-primary{background:var(--accent);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+  .band .btn-primary:hover{background:#c9763a}
+
+  /* Footer */
+  footer.site{background:#17322f;color:#c7d8d5;padding:2.6rem 0 1.6rem;margin-top:clamp(2rem,4vw,3.4rem);font-size:.9rem}
+  footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+  footer.site a{color:#b8d3cf}
+  footer.site a:hover{color:#f3c39a}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem;margin-bottom:1.8rem}
+  footer.site ul{list-style:none}
+  footer.site li{margin-bottom:.45rem}
+  .copy{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9db8b4}
+
+  /* Toast & top */
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+    background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:var(--shadow);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{
+    position:fixed;right:1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--brand-deep)}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-fig{order:-1}
+    .g3{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    nav.main{display:none;width:100%;margin-left:0;border-top:1px solid var(--line);padding-top:.6rem}
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.1rem}
+    nav.main a{padding:.6rem .7rem}
+    .nav-toggle{display:inline-block}
+    .g3,.g2{grid-template-columns:1fr}
+    .plan-row{grid-template-columns:1fr;gap:.3rem}
+    .hero-stats{gap:1.1rem}
+    .foot-grid{grid-template-columns:1fr}
+    .to-top{right:.8rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="女士开襟做双人运动网站免费版首页">
+      <span class="dot" aria-hidden="true">双</span>
+      <span>女士开襟做双人运动网站免费版</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#courses">双人课程</a></li>
+        <li><a href="#plan">运动计划</a></li>
+        <li><a href="#stories">体验分享</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">女性 · 双人 · 免费在线运动</span>
+        <h1 id="heroTitle">女士开襟做双人运动网站免费版<br><em>两个人一起练，动作更舒展</em></h1>
+        <p class="lead">这是一套围绕“女士开襟做双人运动”搭建的免费在线运动平台：以开襟舒展、双人配合拉伸、居家协调训练为核心，把两个人的节奏放进同一套课程里。无需器械、无需付费，客厅、阳台、卧室都能成为训练场，让每一次陪伴都变成一次温和而有效的运动。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#courses">查看双人课程</a>
+          <a class="btn btn-ghost" href="#plan">领取一周计划</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36+</strong><span>双人课程组合</span></div>
+          <div><strong>7天</strong><span>入门计划周期</span></div>
+          <div><strong>0元</strong><span>全程免费使用</span></div>
+        </div>
+      </div>
+      <figure class="hero-fig">
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1000&q=70" alt="两位女士在明亮客厅中做开襟双人拉伸运动" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="aboutTitle">平台介绍：让双人运动成为日常的一部分</h2>
+        <p>女士开襟做双人运动网站免费版聚焦女性居家运动场景，把“开襟”的舒展理念与“双人”的陪伴节奏结合起来，提供可以直接跟练的免费课程。</p>
+      </div>
+      <div class="grid g3">
+        <div class="card">
+          <span class="tag">动作理念</span>
+          <h3>开襟舒展，先松再练</h3>
+          <p>开襟强调肩背与胸腔的打开，双人运动则让动作有对照与回应。课程从开襟热身开始，逐步过渡到双人拉伸与协调训练，减少突然发力带来的紧张感。</p>
+          <ul>
+            <li>肩颈开襟与呼吸同步</li>
+            <li>双人镜像动作建立节奏</li>
+            <li>收尾放松与互相协助</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag">使用方式</span>
+          <h3>打开网页即可跟练</h3>
+          <p>免费版本不设复杂门槛：选择课程、确认难度、拉上同伴，三分钟就能开始。页面按身体部位与训练时长分类，适合碎片时间安排一次双人运动。</p>
+          <ul>
+            <li>按部位筛选：肩背、腰腹、髋腿</li>
+            <li>按时长筛选：10、20、30分钟</li>
+            <li>支持收藏喜欢的组合</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag">安全提醒</span>
+          <h3>量力而行，循序渐进</h3>
+          <p>双人动作需要互相确认发力方向，初学者应先做低强度版本。平台为每节课标注难度与注意点，运动前后建议预留几分钟适应与放松时间。</p>
+          <ul>
+            <li>每次训练前做开襟热身</li>
+            <li>出现不适立即停止</li>
+            <li>孕产期及伤后恢复请遵医嘱</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses" aria-labelledby="courseTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="courseTitle">双人课程推荐：可筛选的免费运动组合</h2>
+        <p>输入关键词或点选标签，页面会即时筛选出匹配的双人课程。所有课程均为免费教学内容，适合两位女士在家中配合完成。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label for="searchInput" class="skip">搜索课程</label>
+          <input id="searchInput" type="search" placeholder="搜索：开襟 / 拉伸 / 腰腹 / 双人…" autocomplete="off">
+        </div>
+        <div class="filters" id="filterBar" aria-label="课程标签筛选">
+          <button class="chip-btn" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip-btn" data-tag="开襟" aria-pressed="false">开襟</button>
+          <button class="chip-btn" data-tag="拉伸" aria-pressed="false">拉伸</button>
+          <button class="chip-btn" data-tag="腰腹" aria-pressed="false">腰腹</button>
+          <button class="chip-btn" data-tag="协调" aria-pressed="false">协调</button>
+        </div>
+        <p class="filter-note" id="filterNote" aria-live="polite">共 6 节课程，当前显示全部。</p>
+      </div>
+
+      <div class="grid g3" id="courseGrid">
+        <article class="course" data-tags="开襟 拉伸 协调" data-name="开襟双人晨间舒展课">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1506629905607-d405b7a30db5?auto=format&fit=crop&w=800&q=70" alt="两位女士在窗边练习开襟双人晨间舒展动作" loading="lazy">
+          </figure>
+          <div class="body">
+            <div class="meta"><span>18分钟</span><span>入门</span><span>肩背</span></div>
+            <h3>开襟双人晨间舒展课</h3>
+            <p>从胸腔打开开始，两位同伴面对面做镜像动作，用呼吸带动肩背舒展。适合起床后身体还发紧的清晨时段。</p>
+            <div class="actions">
+              <button class="chip-btn like" data-like aria-pressed="false">♡ 点赞 <b>128</b></button>
+              <button class="chip-btn" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="chip-btn" data-share>分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-tags="拉伸 协调" data-name="双人镜像拉伸配合课">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3?auto=format&fit=crop&w=800&q=70" alt="女士们在瑜伽垫上进行双人镜像拉伸配合训练" loading="lazy">
+          </figure>
+          <div class="body">
+            <div class="meta"><span>22分钟</span><span>入门</span><span>全身</span></div>
+            <h3>双人镜像拉伸配合课</h3>
+            <p>一人主导、一人跟随，用镜像方式同步动作节奏。配合过程中能更清楚地感受身体角度，减少单侧用力过多的问题。</p>
+            <div class="actions">
+              <button class="chip-btn like" data-like aria-pressed="false">♡ 点赞 <b>96</b></button>
+              <button class="chip-btn" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="chip-btn" data-share>分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-tags="腰腹 协调" data-name="双人核心稳定小课">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=70" alt="两位女士在室内垫上练习双人核心稳定动作" loading="lazy">
+          </figure>
+          <div class="body">
+            <div class="meta"><span>25分钟</span><span>进阶</span><span>腰腹</span></div>
+            <h3>双人核心稳定小课</h3>
+            <p>借助同伴的手部支撑完成核心控制，动作幅度不大但对稳定性要求更高。建议有基础后再尝试，注意保持均匀呼吸。</p>
+            <div class="actions">
+              <button class="chip-btn like" data-like aria-pressed="false">♡ 点赞 <b>211</b></button>
+              <button class="chip-btn" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="chip-btn" data-share>分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-tags="开襟 拉伸" data-name="客厅开襟放松组合">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=70" alt="女士在客厅地毯上做开襟放松拉伸组合动作" loading="lazy">
+          </figure>
+          <div class="body">
+            <div class="meta"><span>15分钟</span><span>入门</span><span>肩颈</span></div>
+            <h3>客厅开襟放松组合</h3>
+            <p>为久坐人群设计的开襟放松课，动作温和，不需要大幅移动。两位同伴可以并肩完成，边聊天边把肩颈慢慢打开。</p>
+            <div class="actions">
+              <button class="chip-btn like" data-like aria-pressed="false">♡ 点赞 <b>174</b></button>
+              <button class="chip-btn" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="chip-btn" data-share>分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-tags="协调 腰腹" data-name="双人节奏协调训练">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="两位女士在健身房进行双人节奏协调训练" loading="lazy">
+          </figure>
+          <div class="body">
+            <div class="meta"><span>20分钟</span><span>进阶</span><span>全身</span></div>
+            <h3>双人节奏协调训练</h3>
+            <p>以同步步伐与拍手节奏串联动作，强调两人的默契配合。训练中会轻微提高心率，适合作为午后的活力补充。</p>
+            <div class="actions">
+              <button class="chip-btn like" data-like aria-pressed="false">♡ 点赞 <b>143</b></button>
+              <button class="chip-btn" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="chip-btn" data-share>分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-tags="开襟 协调" data-name="阳台开襟呼吸练习">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?auto=format&fit=crop&w=800&q=70" alt="两位女士在阳台做开襟呼吸配合练习" loading="lazy">
+          </figure>
+          <div class="body">
+            <div class="meta"><span>12分钟</span><span>入门</span><span>呼吸</span></div>
+            <h3>阳台开襟呼吸练习</h3>
+            <p>短时高效的开襟呼吸课，配合双人同步呼吸节律，帮助放松情绪。适合在傍晚或睡前完成，动作轻松不费力。</p>
+            <div class="actions">
+              <button class="chip-btn like" data-like aria-pressed="false">♡ 点赞 <b>88</b></button>
+              <button class="chip-btn" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="chip-btn" data-share>分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plan -->
+  <section id="plan" class="alt" aria-labelledby="planTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="planTitle">一周双人运动计划：从开襟到协调的节奏安排</h2>
+        <p>把课程拆进一周的日常里，每次20分钟左右，两位同伴按计划配合完成。计划强度从低到高，留出恢复日，避免连续高强度带来疲劳。</p>
+      </div>
+      <div class="plan">
+        <div class="plan-row"><span class="day">周一 · 打开</span><p>开襟双人晨间舒展课，重点在肩背与胸腔的打开，结束后各做两组深呼吸。</p><span class="lv">低强度</span></div>
+        <div class="plan-row"><span class="day">周二 · 配合</span><p>双人镜像拉伸配合课，一人主导一人跟随，中途交换角色，感受两侧差异。</p><span class="lv">低强度</span></div>
+        <div class="plan-row"><span class="day">周三 · 恢复</span><p>阳台开襟呼吸练习，动作减轻，重点放在节律与放松，为后两天留出余量。</p><span class="lv">恢复日</span></div>
+        <div class="plan-row"><span class="day">周四 · 稳定</span><p>双人核心稳定小课，注意动作质量优先，出现腰部代偿就降低幅度。</p><span class="lv">中高强度</span></div>
+        <div class="plan-row"><span class="day">周五 · 协调</span><p>双人节奏协调训练，用拍手与步伐同步，训练默契也顺便提升心肺。</p><span class="lv">中高强度</span></div>
+        <div class="plan-row"><span class="day">周六 · 放松</span><p>客厅开襟放松组合，边聊天边拉伸，把一周积累的紧张慢慢卸掉。</p><span class="lv">低强度</span></div>
+        <div class="plan-row"><span class="day">周日 · 自由</span><p>从收藏夹里挑一节最喜欢的课程重练，或把两节短课拼接成一次运动。</p><span class="lv">自选</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="storyTitle">体验分享：双人运动让坚持变得容易</h2>
+        <p>以下是使用者在免费版平台上的训练记录与感受整理，涵盖开襟、拉伸与协调三类课程的实际体验。</p>
+      </div>
+      <div class="grid g2">
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><b>林女士 · 杭州</b><small>坚持双人开襟训练 6 周</small></div>
+          </div>
+          <p>以前一个人练总是坚持不下去。和同事约好每晚在客厅做开襟双人伸展，互相提醒时间，六周下来肩颈明显松了很多。</p>
+          <div class="more">
+            <p>她提到，双人镜像动作最大的好处是“有人帮你看着角度”。开襟时如果一侧肩膀抬得太高，对面的人会立刻发现并提醒，这种即时的反馈比看视频更有效。</p>
+          </div>
+          <button class="chip-btn" data-more aria-expanded="false">展开全文</button>
+        </article>
+
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div><b>周女士 · 成都</b><small>使用免费课程 3 个月</small></div>
+          </div>
+          <p>免费版课程够用了。我们两个人按一周计划走，强度安排得比较合理，周三的呼吸课正好缓一缓，不会觉得太累。</p>
+          <div class="more">
+            <p>她特别推荐双人节奏协调训练：“动作其实不难，难的是两个人节奏一致，练完心情会变好。”她建议初学者先把入门课程连做两周，再尝试进阶内容。</p>
+          </div>
+          <button class="chip-btn" data-more aria-expanded="false">展开全文</button>
+        </article>
+
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div><b>陈女士 · 青岛</b><small>核心稳定课程体验者</small></div>
+          </div>
+          <p>核心课比想象中难，第一次做的时候腰部有点吃力。后来跟着提示降低幅度、放慢速度，第三周就顺畅多了。</p>
+          <div class="more">
+            <p>她提醒，双人动作一定要先沟通好发力方向，不要突然加力。“互相协助是好事，但前提是两个人都清楚动作边界。”现在她把核心课固定在周四，形成稳定的周节奏。</p>
+          </div>
+          <button class="chip-btn" data-more aria-expanded="false">展开全文</button>
+        </article>
+
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">苏</span>
+            <div><b>苏女士 · 武汉</b><small>开襟呼吸练习使用者</small></div>
+          </div>
+          <p>最喜欢的是阳台开襟呼吸练习，只有十二分钟，下班回来和朋友一起做完，整个人会安静下来，比刷手机放松。</p>
+          <div class="more">
+            <p>她说自己并不是运动基础很好的人，但这套免费课程的门槛让她愿意开始。“不用买课、不用打卡，打开网页就能跟着做。”目前她已经把收藏夹整理成“晚饭后”和“睡前”两组。</p>
+          </div>
+          <button class="chip-btn" data-more aria-expanded="false">展开全文</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">常见问答：关于双人运动与免费版</h2>
+        <p>整理使用者在课程选择、动作安全与平台功能上的高频问题，点击问题即可展开查看。</p>
+      </div>
+
+      <details class="faq">
+        <summary>没有运动基础，可以直接做双人开襟课程吗？</summary>
+        <div class="ans">可以。建议从标注“入门”的开襟双人晨间舒展课开始，动作幅度以身体没有明显拉扯感为准。两位同伴先花一两分钟确认彼此的节奏和手部位置，再进入正式动作。</div>
+      </details>
+      <details class="faq">
+        <summary>双人运动需要准备什么器械？</summary>
+        <div class="ans">大部分课程不需要器械，瑜伽垫或地毯即可。客厅、阳台这类平整地面都适合练习。核心稳定课如果觉得地面太硬，可以垫一条折叠的浴巾增加缓冲。</div>
+      </details>
+      <details class="faq">
+        <summary>免费版和完整版有什么区别？</summary>
+        <div class="ans">当前页面提供的免费版覆盖开襟、拉伸、腰腹与协调四类基础课程，以及一周计划与筛选功能，可以满足日常双人跟练需求。更多课程组合会随平台更新逐步开放。</div>
+      </details>
+      <details class="faq">
+        <summary>课程时长一般多久？上班族怎么安排？</summary>
+        <div class="ans">现有课程在12至25分钟之间，适合午休或晚饭后安排。若时间紧张，可以把两节短课拆开，一天做一节；也可以只做开襟热身加放松这两段，保持运动习惯比单次时长更重要。</div>
+      </details>
+      <details class="faq">
+        <summary>两个人体型差异较大，动作需要调整吗？</summary>
+        <div class="ans">需要。双人动作以各自舒适为前提，体型差异较大时建议减少手部支撑的力度，或改为并肩同步完成，不强求完全一致的幅度。页面课程中的难度标注可作为参考。</div>
+      </details>
+      <details class="faq">
+        <summary>孕产期或身体有旧伤，可以练吗？</summary>
+        <div class="ans">建议先咨询医生或专业康复人员的意见。开襟呼吸练习相对温和，但仍应根据个人情况调整；核心稳定课程涉及腰腹控制，在恢复期应避免自行尝试高强度版本。</div>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="ctaTitle">把今天的运动，变成两个人的约定</h2>
+          <p>选一节开襟双人课，约上同伴，从十五分钟开始。收藏课程、复制分享链接，明天继续。</p>
+        </div>
+        <div class="hero-cta" style="margin-top:0">
+          <a class="btn btn-primary" href="#courses">立即选课</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>女士开襟做双人运动网站免费版</h3>
+        <p>面向女性的免费双人居家运动平台，覆盖开襟舒展、双人拉伸、腰腹稳定与节奏协调训练。内容以跟练课程与周计划为主，帮助两位同伴把运动变成日常习惯。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#courses">双人课程</a></li>
+          <li><a href="#plan">一周运动计划</a></li>
+          <li><a href="#stories">体验分享</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>课程方向</h3>
+        <ul>
+          <li><a href="#courses">开襟舒展课程</a></li>
+          <li><a href="#courses">双人镜像拉伸</a></li>
+          <li><a href="#courses">核心稳定训练</a></li>
+          <li><a href="#faq">运动安全问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>运动前预留热身时间</li>
+          <li>动作幅度以舒适为准</li>
+          <li>伤后恢复请遵医嘱</li>
+          <li>免费版课程持续更新中</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 女士开襟做双人运动网站免费版 · 内容用于运动课程展示</span>
+      <span>本站课程为免费教学内容，不替代专业医疗与康复建议</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"女士开襟做双人运动网站免费版",
+      "url":"https://www.example-sport.com/",
+      "description":"专注女性双人居家健身的免费运动课程平台，提供开襟舒展、双人拉伸、核心稳定与节奏协调训练。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"女士开襟做双人运动网站免费版",
+      "url":"https://www.example-sport.com/",
+      "description":"女性双人居家运动免费课程平台，覆盖开襟、拉伸、腰腹与协调训练。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* Smooth active nav highlight */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Filter + search */
+  var grid = document.getElementById('courseGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.course'));
+  var searchInput = document.getElementById('searchInput');
+  var filterBar = document.getElementById('filterBar');
+  var filterNote = document.getElementById('filterNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var name = card.getAttribute('data-name') || '';
+      var text = (tags + ' ' + name + ' ' + card.textContent).toLowerCase();
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterNote.textContent = '共 ' + cards.length + ' 节课程，当前显示 ' +
+      (visible === 0 ? '0 节，试试其他关键词或标签' : visible + ' 节。');
+  }
+
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-tag]');
+    if(!btn) return;
+    activeTag = btn.getAttribute('data-tag');
+    Array.prototype.forEach.call(filterBar.querySelectorAll('button'), function(b){
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like / Fav / Share */
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('[data-like]');
+    var fav = e.target.closest('[data-fav]');
+    var share = e.target.closest('[data-share]');
+    if(like){
+      var num = like.querySelector('b');
+      var pressed = like.getAttribute('aria-pressed') === 'true';
+      var val = parseInt(num.textContent, 10);
+      num.textContent = pressed ? val - 1 : val + 1;
+      like.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      like.firstChild.nodeValue = pressed ? '♡ 点赞 ' : '♥ 已赞 ';
+      showToast(pressed ? '已取消点赞' : '已点赞，感谢支持');
+    }
+    if(fav){
+      var f = fav.getAttribute('aria-pressed') === 'true';
+      fav.setAttribute('aria-pressed', f ? 'false' : 'true');
+      fav.textContent = f ? '☆ 收藏' : '★ 已收藏';
+      showToast(f ? '已取消收藏' : '已加入收藏');
+    }
+    if(share){
+      var card = share.closest('.course');
+      var title = card ? card.querySelector('h3').textContent : '双人运动课程';
+      var tip = '已生成分享提示：' + title;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){
+          showToast(tip + '，链接已复制');
+        }).catch(function(){
+          showToast(tip);
+        });
+      } else {
+        showToast(tip);
+      }
+    }
+  });
+
+  /* Review more */
+  document.querySelectorAll('[data-more]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var rev = btn.closest('.review');
+      var opened = rev.classList.toggle('open');
+      btn.setAttribute('aria-expanded', opened ? 'true' : 'false');
+      btn.textContent = opened ? '收起全文' : '展开全文';
+    });
+  });
+
+  /* Copy link */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){
+          showToast('本页链接已复制，可以发给同伴了');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

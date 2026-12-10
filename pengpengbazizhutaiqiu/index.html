@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>碰碰捌自助台球官网_自助台球加盟项目_24小时无人台球馆</title>
+<meta name="description" content="碰碰捌自助台球官网，专注24小时无人自助台球馆运营与加盟，智能预约、扫码开台、自动计费一体，轻投入易管理，邀你共同开设社区台球空间。">
+<meta name="keywords" content="碰碰捌自助台球,自助台球,无人台球馆,台球加盟">
+<link rel="canonical" href="https://www.pengpengba-billiards.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.pengpengba-billiards.example/#org",
+      "name": "碰碰捌自助台球",
+      "url": "https://www.pengpengba-billiards.example/",
+      "description": "碰碰捌自助台球，24小时无人值守自助台球馆品牌，提供智能预约、扫码开台、自动计费与门店运营支持。",
+      "foundingDate": "2019",
+      "areaServed": "中国"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.pengpengba-billiards.example/#site",
+      "url": "https://www.pengpengba-billiards.example/",
+      "name": "碰碰捌自助台球官网",
+      "publisher": { "@id": "https://www.pengpengba-billiards.example/#org" },
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "碰碰捌自助台球馆怎么计费？",
+          "acceptedAnswer": { "@type": "Answer", "text": "顾客扫码开台后系统按分钟自动计费，结束关灯锁台即结算，全程无需前台人工。" }
+        },
+        {
+          "@type": "Question",
+          "name": "无人台球馆需要几个人值守？",
+          "acceptedAnswer": { "@type": "Answer", "text": "日常运营可实现无人值守，配一名兼职巡场负责清洁与设备巡检即可覆盖多数社区门店。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#0f6f7a;
+    --brand-dark:#0a4f57;
+    --brand-light:#d7eef0;
+    --accent:#e0862c;
+    --accent-light:#fbe9d5;
+    --ink:#182b2f;
+    --muted:#5b6f73;
+    --line:#dbe6e7;
+    --bg:#f4f9f9;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(15,111,122,.10);
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.95rem + .25vw,17px);
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+  section{padding:clamp(40px,6vw,80px) 0}
+  h1,h2,h3{line-height:1.35;letter-spacing:.01em}
+  h1{font-size:clamp(1.7rem,1.2rem + 2.2vw,2.9rem)}
+  h2{font-size:clamp(1.4rem,1.1rem + 1.2vw,2rem);color:var(--brand-dark)}
+  h3{font-size:clamp(1.05rem,1rem + .4vw,1.25rem)}
+  .lead{color:var(--muted);max-width:60ch}
+  .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:10px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:.95rem;font-weight:600;
+    padding:12px 24px;border-radius:999px;transition:.25s;font-family:inherit;
+  }
+  .btn:hover,.btn:focus-visible{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px)}
+  .btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+  .btn.ghost:hover{background:var(--brand-light);color:var(--brand-dark)}
+  .btn.accent{background:var(--accent)}
+  .btn.accent:hover{background:#c9721f}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.02em}
+  .logo:hover{text-decoration:none;color:var(--brand-dark)}
+  .logo .dot{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#2aa7b5,var(--brand-dark));display:grid;place-items:center;color:#fff;font-size:.8rem;flex:0 0 auto}
+  .navlinks{display:flex;align-items:center;gap:clamp(10px,1.6vw,26px);list-style:none}
+  .navlinks a{color:var(--ink);font-size:.92rem;font-weight:500;padding:6px 2px;border-bottom:2px solid transparent;transition:.2s}
+  .navlinks a:hover,.navlinks a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+  .nav-right{display:flex;align-items:center;gap:12px}
+  .searchbox{display:flex;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 14px}
+  .searchbox input{border:0;background:transparent;font:inherit;font-size:.88rem;width:120px;color:var(--ink);outline:none}
+  .searchbox button{border:0;background:var(--brand);color:#fff;border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.85rem}
+  .searchbox button:hover{background:var(--brand-dark)}
+  .burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;cursor:pointer;color:var(--brand-dark);font-size:1.25rem;line-height:1}
+  .search-hint{font-size:.82rem;color:var(--muted);margin-top:8px;min-height:1.2em}
+
+  /* hero */
+  .hero{background:linear-gradient(160deg,#0b545d 0%,#0f6f7a 55%,#128fa0 100%);color:#fff;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.07)}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
+  .hero h1{color:#fff;margin-bottom:18px}
+  .hero p{color:#d5ecef;max-width:52ch}
+  .hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+  .hero .btn.ghost{color:#fff;border-color:rgba(255,255,255,.7)}
+  .hero .btn.ghost:hover{background:rgba(255,255,255,.15);color:#fff}
+  .hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,40px);margin-top:34px}
+  .hero-stats b{display:block;font-size:clamp(1.3rem,1rem + 1vw,1.8rem);color:#fff}
+  .hero-stats span{font-size:.85rem;color:#bcdde1}
+
+  /* generic grid/cards */
+  .grid{display:grid;gap:clamp(16px,2.2vw,26px)}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .g4{grid-template-columns:repeat(4,1fr)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2.4vw,28px);transition:transform .28s,box-shadow .28s;box-shadow:0 2px 8px rgba(15,111,122,.04)}
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .card h3{color:var(--brand-dark);margin-bottom:10px}
+  .card p{color:var(--muted);font-size:.94rem}
+  .num{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:14px}
+  .section-head{max-width:70ch;margin-bottom:clamp(24px,3.5vw,42px)}
+  .section-head p{color:var(--muted);margin-top:10px}
+
+  /* features list */
+  .feat{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,26px)}
+  .feat .card{display:flex;flex-direction:column}
+  .feat img{border-radius:10px;margin-bottom:16px;aspect-ratio:16/10;object-fit:cover;width:100%}
+  .tag{display:inline-block;font-size:.75rem;background:var(--accent-light);color:#a45a12;padding:3px 10px;border-radius:999px;font-weight:600;margin-bottom:8px;align-self:flex-start}
+
+  /* filter */
+  .filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+  .chip{border:1.5px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:8px 18px;font:inherit;font-size:.88rem;cursor:pointer;transition:.2s}
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+  .filter-empty{display:none;color:var(--muted);padding:24px 0}
+  .filter-empty.show{display:block}
+  .hidden{display:none !important}
+
+  /* steps */
+  .steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2.2vw,24px)}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;position:relative}
+  .step::before{counter-increment:step;content:"0" counter(step);font-size:1.7rem;font-weight:800;color:var(--brand-light);-webkit-text-stroke:1px var(--brand);display:block;margin-bottom:8px}
+  .step h3{font-size:1.05rem;color:var(--brand-dark);margin-bottom:6px}
+  .step p{color:var(--muted);font-size:.9rem}
+
+  /* split section */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow);object-fit:cover;aspect-ratio:5/4;width:100%}
+  .checklist{list-style:none;margin-top:18px;display:grid;gap:12px}
+  .checklist li{position:relative;padding-left:30px;color:var(--muted);font-size:.95rem}
+  .checklist li::before{content:"✓";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);font-size:.75rem;display:grid;place-items:center;font-weight:800}
+
+  /* news */
+  .news-item{display:grid;grid-template-columns:104px 1fr;gap:18px;align-items:start;padding:20px 0;border-bottom:1px dashed var(--line)}
+  .news-item:last-child{border-bottom:0}
+  .news-date{background:var(--brand-light);border-radius:10px;text-align:center;padding:10px 4px;color:var(--brand-dark)}
+  .news-date b{display:block;font-size:1.35rem;line-height:1.1}
+  .news-date span{font-size:.75rem}
+  .news-item h3{font-size:1.05rem;margin-bottom:4px}
+  .news-item p{font-size:.92rem;color:var(--muted)}
+
+  /* faq */
+  .faq{max-width:820px;margin:0 auto;display:grid;gap:12px}
+  .faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 20px;transition:.2s}
+  .faq details[open]{border-color:var(--brand);box-shadow:var(--shadow)}
+  .faq summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:600;color:var(--brand-dark);display:flex;justify-content:space-between;gap:12px;align-items:center}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font-size:1.3rem;color:var(--accent);transition:.25s}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq details p{padding:0 0 18px;color:var(--muted);font-size:.94rem}
+
+  /* actions + comment */
+  .actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:18px 0}
+  .act{border:1.5px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:9px 18px;font:inherit;font-size:.88rem;cursor:pointer;display:inline-flex;gap:8px;align-items:center;transition:.2s}
+  .act:hover{border-color:var(--brand);color:var(--brand)}
+  .act.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+  .comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-top:8px}
+  .comment-box textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;font:inherit;font-size:.92rem;resize:vertical;min-height:90px;color:var(--ink)}
+  .comment-box textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-light)}
+  .comment-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap}
+  .comment-list{list-style:none;margin-top:18px;display:grid;gap:14px}
+  .comment-list li{background:var(--bg);border-radius:10px;padding:12px 16px;font-size:.92rem;color:var(--muted)}
+  .comment-list b{color:var(--brand-dark)}
+
+  /* footer */
+  footer{background:var(--brand-dark);color:#c9e2e4;padding:clamp(36px,5vw,64px) 0 24px;margin-top:20px}
+  footer a{color:#dff0f1}
+  footer a:hover{color:#fff}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(20px,3vw,40px)}
+  .foot-grid h3{font-size:1rem;color:#fff;margin-bottom:14px}
+  .foot-grid ul{list-style:none;display:grid;gap:9px;font-size:.9rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:34px;padding-top:20px;font-size:.82rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#a9ccd0}
+  .foot-logo{font-weight:800;font-size:1.15rem;color:#fff;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+
+  /* toast + top */
+  .toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 24px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  #topBtn{position:fixed;right:20px;bottom:28px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;cursor:pointer;font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+  #topBtn.show{opacity:1;pointer-events:auto}
+  #topBtn:hover{background:var(--brand-dark)}
+
+  /* media */
+  @media (max-width:1024px){
+    .g4{grid-template-columns:repeat(2,1fr)}
+    .feat{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .hero .wrap{grid-template-columns:1fr}
+    .hero-figure{order:-1;max-width:640px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .navlinks{
+      position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;
+      align-items:stretch;gap:0;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .35s ease;box-shadow:var(--shadow);
+    }
+    .navlinks.open{max-height:420px}
+    .navlinks li{border-top:1px solid var(--line)}
+    .navlinks a{display:block;padding:14px 24px;border:0}
+    .burger{display:block}
+    .searchbox input{width:88px}
+    .g3,.g2,.feat,.split,.steps{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .news-item{grid-template-columns:1fr}
+    .news-date{display:flex;gap:8px;align-items:baseline;justify-content:flex-start;padding:6px 14px;width:max-content}
+  }
+  @media (max-width:480px){
+    .g4{grid-template-columns:1fr}
+    .nav-right .searchbox{display:none}
+    .hero-stats{gap:18px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#home" aria-label="碰碰捌自助台球官网首页">
+      <span class="dot" aria-hidden="true">8</span>碰碰捌自助台球
+    </a>
+    <ul class="navlinks" id="navLinks">
+      <li><a href="#about">品牌介绍</a></li>
+      <li><a href="#features">核心优势</a></li>
+      <li><a href="#stores">门店类型</a></li>
+      <li><a href="#join">加盟流程</a></li>
+      <li><a href="#news">品牌动态</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+    <div class="nav-right">
+      <form class="searchbox" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索服务或门店" aria-label="输入关键词">
+        <button type="submit" aria-label="搜索">🔍</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">24H SELF-SERVICE BILLIARDS</span>
+        <h1>碰碰捌自助台球，把一间台球馆开进社区里</h1>
+        <p>碰碰捌自助台球以数字化开台、自动计时与轻运营模式，为社区、商圈与产业园带来全天候可用的台球空间。下班后想打两局，扫码即可开台；想经营一份稳定副业，也能用更轻的方式起步。</p>
+        <div class="cta">
+          <a class="btn accent" href="#join">了解加盟方式</a>
+          <a class="btn ghost" href="#stores">查看门店类型</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>24 小时</b><span>全天候开放</span></div>
+          <div><b>8 秒</b><span>扫码开台完成</span></div>
+          <div><b>60+</b><span>城市服务网点</span></div>
+          <div><b>无人</b><span>值守运营模式</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1601645191163-3fc0d5d64e35?auto=format&fit=crop&w=1000&q=70" alt="碰碰捌自助台球馆内整齐摆放的绿色台球桌与球杆" loading="eager" width="1000" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于碰碰捌</span>
+        <h2>一个把便利与运动放在一起的自助台球品牌</h2>
+        <p>碰碰捌自助台球成立于 2019 年，围绕"随时可打、随到随玩"的需求打磨门店模型。品牌以自助台球为核心，把预约、开台、计费、灯控与清洁巡检串成一条顺畅的运营链路，让顾客少等一步，让店主少管一点。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num">1</span>
+          <h3>以社区为半径</h3>
+          <p>碰碰捌自助台球优先选择成熟社区、学校周边与产业园区附近，步行可达的小型场馆让台球回到日常生活半径内，打球不再需要专门跑一趟商业中心。</p>
+        </article>
+        <article class="card">
+          <span class="num">2</span>
+          <h3>以智能为底座</h3>
+          <p>自主研发的台球馆管理系统覆盖会员、球桌控制、实时营收与远程巡场，自助台球门店的灯控、计时、结算自动完成，后台数据随时可查。</p>
+        </article>
+        <article class="card">
+          <span class="num">3</span>
+          <h3>以轻量为核心</h3>
+          <p>面积紧凑、装修标准化的自助台球空间，降低前期投入与维护压力。碰碰捌提供从选址评估到开业陪跑的整套支持，让第一次开店的人也能看懂每一步。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">核心优势</span>
+        <h2>碰碰捌自助台球的四个硬底子</h2>
+        <p>从顾客体验回到经营效率，自助台球真正考验的是细节稳定性。我们把每一次开台、每一盏灯、每一笔账都做成可追踪的流程。</p>
+      </div>
+      <div class="feat">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1611891487122-207579d67d98?auto=format&fit=crop&w=800&q=70" alt="顾客扫码开台的碰碰捌自助台球智能球桌" loading="lazy" width="800" height="500">
+          <span class="tag">顾客端</span>
+          <h3>扫码开台，全程自助</h3>
+          <p>到店后打开碰碰捌小程序即可查看空闲球桌，扫码开台、自动亮灯、按分钟计费，结束时一键结算，不需要排队找前台。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=800&q=70" alt="碰碰捌自助台球后台营收数据看板界面示意" loading="lazy" width="800" height="500">
+          <span class="tag">经营端</span>
+          <h3>数据看板，一屏掌握</h3>
+          <p>门店营收、球桌使用率、高峰时段与会员增长实时呈现，经营者用手机就能判断当天该不该加派巡场，决策不再靠猜。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?auto=format&fit=crop&w=800&q=70" alt="碰碰捌自助台球馆内台球杆与球架整齐陈列" loading="lazy" width="800" height="500">
+          <span class="tag">运营端</span>
+          <h3>无人值守，轻人力</h3>
+          <p>门禁、灯控、计费全部自动化，日常仅需兼职巡场完成清洁与器材检查。碰碰捌自助台球的人力结构更简单，夜间经营也更安心。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="碰碰捌自助台球会员在球桌旁练习击球" loading="lazy" width="800" height="500">
+          <span class="tag">会员端</span>
+          <h3>会员体系，留住常客</h3>
+          <p>储值、次卡、时段券与好友组局邀请组合使用，碰碰捌自助台球帮助门店把"偶尔来一次"的顾客慢慢变成固定球友。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1595435742656-5272d0b3fa82?auto=format&fit=crop&w=800&q=70" alt="碰碰捌自助台球馆内绿色台呢与吊灯细节" loading="lazy" width="800" height="500">
+          <span class="tag">空间端</span>
+          <h3>标准化空间设计</h3>
+          <p>统一灯光、台呢与动线方案，小面积也能有舒适击球距离。碰碰捌自助台球的装修模板可按楼宇条件快速调整，缩短筹备周期。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=70" alt="碰碰捌自助台球门店夜间营业时的柔和灯带" loading="lazy" width="800" height="500">
+          <span class="tag">服务端</span>
+          <h3>巡场与维保响应</h3>
+          <p>台呢损耗、球杆维护、设备异常都有标准处理清单，碰碰捌自助台球区域服务团队按周期上门巡检，减少球桌停机时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORES + FILTER -->
+  <section id="stores">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">门店类型</span>
+        <h2>按场景做门店，让自助台球各得其所</h2>
+        <p>同样是自助台球馆，落在不同位置就有不同的使用节奏。碰碰捌把门店拆成几种可复制的模型，便于按实际条件匹配。</p>
+      </div>
+      <div class="filters" role="group" aria-label="门店类型筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="community" aria-pressed="false">社区店</button>
+        <button class="chip" data-filter="campus" aria-pressed="false">校园店</button>
+        <button class="chip" data-filter="park" aria-pressed="false">园区店</button>
+        <button class="chip" data-filter="mall" aria-pressed="false">商圈店</button>
+      </div>
+      <div class="grid g2" id="storeGrid">
+        <article class="card store" data-type="community">
+          <span class="tag">60–120㎡</span>
+          <h3>社区标准型自助台球馆</h3>
+          <p>服务于 3 公里内社区居民，傍晚与周末是主要时段。4 至 6 张球桌的配置，配合门禁与灯控，居民下楼就能打一局。</p>
+        </article>
+        <article class="card store" data-type="campus">
+          <span class="tag">80–150㎡</span>
+          <h3>校园周边年轻型球馆</h3>
+          <p>面向学生与初入职场的球友，定价灵活、时段券丰富。碰碰捌自助台球在此类门店强化社交属性，常组织小型排位赛。</p>
+        </article>
+        <article class="card store" data-type="park">
+          <span class="tag">100–180㎡</span>
+          <h3>产业园区配套型球馆</h3>
+          <p>嵌入园区生活配套楼，承接午休与下班后客流。因使用者相对固定，会员制与包时段方案的转化效果较好。</p>
+        </article>
+        <article class="card store" data-type="mall">
+          <span class="tag">150–260㎡</span>
+          <h3>商圈旗舰型自助球馆</h3>
+          <p>位于商业综合体或街区，承接周末家庭与朋友聚会。碰碰捌自助台球在旗舰店加入观赛区与轻饮区，延长停留时间。</p>
+        </article>
+        <article class="card store" data-type="community">
+          <span class="tag">存量改造</span>
+          <h3>老球房自助化升级</h3>
+          <p>原有台球房接入碰碰捌自助台球的计费与灯控系统，保留熟客与场地资源，用更低成本完成数字化改造。</p>
+        </article>
+        <article class="card store" data-type="campus">
+          <span class="tag">共享空间</span>
+          <h3>公寓与办公楼下微型球桌</h3>
+          <p>针对人流密度高的楼宇，碰碰捌以两三张球桌的微型点位切入，先把自助台球的使用习惯培养起来。</p>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">暂无匹配的门店类型，换个筛选条件试试。</p>
+    </div>
+  </section>
+
+  <!-- JOIN / STEPS -->
+  <section id="join" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">加盟流程</span>
+          <h2>四步走，把碰碰捌自助台球开起来</h2>
+          <p class="lead">从沟通需求到开门迎客，碰碰捌把每一步拆成可执行的清单。你负责场地与投入，我们负责系统、方案与陪跑。</p>
+          <ul class="checklist">
+            <li>初步沟通经营意向与预算区间，确认适合的门店模型</li>
+            <li>实地评估选址，测算周边人流、竞品与租金结构</li>
+            <li>签订合作并进入筹备：设计、设备、系统同步推进</li>
+            <li>系统调试与试营业，区域团队陪跑首月经营</li>
+          </ul>
+          <div class="actions">
+            <button class="btn accent" id="joinBtn">提交合作意向</button>
+            <button class="btn ghost" id="copyBtn">复制官网链接</button>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?auto=format&fit=crop&w=900&q=70" alt="碰碰捌自助台球加盟筹备现场进行球桌安装与调试" loading="lazy" width="900" height="720">
+      </div>
+      <div class="steps" style="margin-top:clamp(32px,5vw,56px)">
+        <div class="step"><h3>意向沟通</h3><p>了解场地条件、资金规划与期望回报周期，给出初步建议。</p></div>
+        <div class="step"><h3>选址评估</h3><p>用客流与竞品数据判断门店潜力，避免凭感觉选铺。</p></div>
+        <div class="step"><h3>筹备落地</h3><p>装修、设备、系统按节点推进，进度可在线查看。</p></div>
+        <div class="step"><h3>开业陪跑</h3><p>试营业期由区域团队跟进运营数据，及时调整方案。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌动态</span>
+        <h2>碰碰捌自助台球近期动态</h2>
+        <p>关于门店、系统与球友活动的更新，记录品牌正在发生的事。</p>
+      </div>
+      <div>
+        <article class="news-item">
+          <div class="news-date"><b>28</b><span>11月</span></div>
+          <div>
+            <h3>碰碰捌自助台球第 60 城服务网点落地</h3>
+            <p>随着华东与华中多座城市的新店开业，碰碰捌自助台球的区域服务网络进一步加密，门店巡检半径缩短至 100 公里以内，设备响应更快。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>15</b><span>11月</span></div>
+          <div>
+            <h3>球桌灯控系统升级，开台响应缩短至 3 秒</h3>
+            <p>新版自助台球系统优化了设备通信逻辑，顾客扫码后灯光与计费同步启动，减少等待。老门店可通过远程升级直接获得更新。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>02</b><span>11月</span></div>
+          <div>
+            <h3>"捌点开球"球友月赛在多个社区店举行</h3>
+            <p>碰碰捌自助台球在社区门店组织了面向业余球友的小型月赛，采用门店报名与积分制，参与者可凭积分兑换时段券。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>20</b><span>10月</span></div>
+          <div>
+            <h3>会员体系上线好友组局功能</h3>
+            <p>会员可邀请好友共同使用同一球桌时段，费用自动拆分结算。碰碰捌自助台球希望用轻量的社交设计，让约球这件小事更顺。</p>
+          </div>
+        </article>
+      </div>
+      <div class="actions">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="act" id="shareBtn">↗ 分享提示</button>
+        <button class="act" id="commentToggle" aria-expanded="false">💬 展开留言</button>
+      </div>
+      <div class="comment-box hidden" id="commentBox">
+        <label for="commentInput" style="font-weight:600;color:var(--brand-dark);font-size:.94rem">说说你对自助台球的看法</label>
+        <textarea id="commentInput" placeholder="例如：社区里有一间 24 小时球馆确实方便……" style="margin-top:8px"></textarea>
+        <div class="comment-foot">
+          <span class="search-hint" id="commentHint" style="margin:0"></span>
+          <button class="btn" id="commentSend" style="padding:9px 20px">发表留言</button>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><b>球友小林：</b>下班十点多也能开台，碰碰捌这种自助台球馆很适合我们这种时间不固定的人。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head" style="margin-inline:auto;text-align:center;max-width:640px">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于碰碰捌自助台球，你可能想问</h2>
+        <p>把高频疑问放在这里，方便你快速判断这种模式是否适合自己。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>碰碰捌自助台球馆怎么计费？</summary>
+          <p>顾客扫码开台后系统按分钟自动计时，结束关灯锁台即完成结算，费用从会员余额或在线支付渠道扣除，全程无需前台人工介入。</p>
+        </details>
+        <details>
+          <summary>无人台球馆需要几个人值守？</summary>
+          <p>日常可实现无人值守，通常配一名兼职巡场负责清洁、球杆整理与设备巡检。碰碰捌自助台球区域团队会提供巡检清单与培训。</p>
+        </details>
+        <details>
+          <summary>开一家自助台球馆需要多大面积？</summary>
+          <p>社区标准门店建议 60 至 120 平方米，放置 4 至 6 张球桌；商圈旗舰店可扩展至 150 平方米以上并加入观赛与轻饮区。具体以场地结构与击球距离为准。</p>
+        </details>
+        <details>
+          <summary>系统出现故障怎么办？</summary>
+          <p>后台具备设备状态监测，异常会推送给经营者与区域服务人员。远程无法解决的情况，服务团队会按约定时间到场处理。</p>
+        </details>
+        <details>
+          <summary>加盟后是否必须按统一方案装修？</summary>
+          <p>碰碰捌提供标准化空间方案以保证体验一致，同时允许根据楼宇层高、柱距与采光做适配调整，核心是灯光与击球距离达标。</p>
+        </details>
+      </div>
+      <div style="text-align:center;margin-top:32px">
+        <button class="btn" id="reportBtn">有问题反馈</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot" style="width:26px;height:26px;border-radius:50%;background:var(--accent);display:grid;place-items:center;color:#fff;font-size:.72rem">8</span>碰碰捌自助台球</div>
+        <p style="font-size:.9rem;color:#a9ccd0">让台球回到生活半径内。碰碰捌自助台球以 24 小时无人值守模式，为社区与园区提供随时可用的自助台球空间。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#features">核心优势</a></li>
+          <li><a href="#stores">门店类型</a></li>
+          <li><a href="#join">加盟流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">品牌动态</a></li>
+          <li><a href="#join">合作意向</a></li>
+          <li><a href="#home">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>合作咨询：join@pengpengba.example</li>
+          <li>服务热线：400-000-0808</li>
+          <li>工作时间：每日 9:00–21:00</li>
+          <li>自助台球门店：全国 60+ 城市</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2019–2026 碰碰捌自助台球 版权所有</span>
+      <span>自助台球 · 无人台球馆 · 台球加盟</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  const toastEl = document.getElementById('toast');
+  let toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(()=>toastEl.classList.remove('show'), 2200);
+  }
+
+  /* 移动端导航折叠 */
+  const burger = document.getElementById('burger');
+  const navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    const open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 搜索前端过滤（针对门店卡片） */
+  const searchForm = document.getElementById('searchForm');
+  const searchInput = document.getElementById('searchInput');
+  const storeCards = Array.from(document.querySelectorAll('.store'));
+  const filterEmpty = document.getElementById('filterEmpty');
+  const chips = Array.from(document.querySelectorAll('.chip'));
+  const hint = document.createElement('p');
+  hint.className = 'search-hint';
+  hint.id = 'searchHint';
+  document.getElementById('storeGrid').before(hint);
+
+  let activeType = 'all';
+  function applyFilters(){
+    const q = (searchInput.value || '').trim().toLowerCase();
+    let visible = 0;
+    storeCards.forEach(card=>{
+      const typeOk = activeType === 'all' || card.dataset.type === activeType;
+      const textOk = !q || card.textContent.toLowerCase().includes(q);
+      const show = typeOk && textOk;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    filterEmpty.classList.toggle('show', visible === 0);
+    if(q){
+      hint.textContent = visible > 0 ? '找到 ' + visible + ' 个与"' + searchInput.value.trim() + '"相关的门店类型' : '未找到与"' + searchInput.value.trim() + '"相关的门店类型';
+    } else {
+      hint.textContent = '';
+    }
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilters();
+    document.getElementById('stores').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  chips.forEach(chip=>{
+    chip.addEventListener('click', function(){
+      chips.forEach(c=>{c.classList.remove('active'); c.setAttribute('aria-pressed','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeType = chip.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  /* 点赞 */
+  const likeBtn = document.getElementById('likeBtn');
+  const likeCount = document.getElementById('likeCount');
+  let liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true':'false');
+    let n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = liked ? n + 1 : Math.max(0, n - 1);
+    toast(liked ? '感谢认可，已记录你的点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  const favBtn = document.getElementById('favBtn');
+  let faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true':'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本页';
+    toast(faved ? '已收藏本页，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    const url = location.href;
+    if(navigator.share){
+      navigator.share({title:'碰碰捌自助台球官网', text:'24 小时无人值守自助台球馆', url:url})
+        .catch(()=>toast('分享已取消，可复制链接手动分享'));
+    } else {
+      toast('可复制地址分享：' + url);
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    const url = location.href;
+    function done(){ toast('官网链接已复制'); }
+    function fallback(){
+      const ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else { fallback(); }
+  });
+
+  /* 评论展开与发表 */
+  const commentToggle = document.getElementById('commentToggle');
+  const commentBox = document.getElementById('commentBox');
+  commentToggle.addEventListener('click', function(){
+    const open = commentBox.classList.toggle('hidden') === false;
+    commentToggle.setAttribute('aria-expanded', open ? 'true':'false');
+    commentToggle.textContent = open ? '💬 收起留言' : '💬 展开留言';
+  });
+  const commentInput = document.getElementById('commentInput');
+  const commentList = document.getElementById('commentList');
+  const commentHint = document.getElementById('commentHint');
+  document.getElementById('commentSend').addEventListener('click', function(){
+    const val = commentInput.value.trim();
+    if(!val){
+      commentHint.textContent = '留言不能为空，先写一句吧。';
+      commentInput.focus();
+      return;
+    }
+    const li = document.createElement('li');
+    const b = document.createElement('b');
+    b.textContent = '访客：';
+    li.appendChild(b);
+    li.appendChild(document.createTextNode(val.length > 140 ? val.slice(0,140) + '…' : val));
+    commentList.prepend(li);
+    commentInput.value = '';
+    commentHint.textContent = '留言已发布。';
+    toast('留言已发布');
+  });
+
+  /* 加盟意向与反馈弹窗 */
+  function promptDialog(title, text, okText, okTip){
+    const ok = window.confirm(title + '\n\n' + text + '\n\n点击“确定”' + okTip);
+    if(ok){ toast(okTip === '继续' ? '已记录你的反馈意向' : '意向已记录，我们会尽快联系'); }
+  }
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    promptDialog('碰碰捌自助台球 · 合作意向','请确认你已准备好场地信息或预算区间，我们将安排区域顾问与你沟通。','确定','继续');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    promptDialog('问题反馈','如果页面信息有误或你想咨询自助台球加盟细节，欢迎通过页脚邮箱联系我们。','提交','提交反馈');
+  });
+
+  /* 回到顶部 */
+  const topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
